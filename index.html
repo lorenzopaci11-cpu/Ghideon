@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ghideon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Pannello laterale Cronologia Chat -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <button id="new-chat-btn" class="floating-btn full-width">+ Nuova Chat</button>
+      </div>
+      <div class="history-label">Cronologia Chat</div>
+      <ul id="history-list" class="history-list"></ul>
+    </aside>
+
+    <!-- Area principale -->
+    <div class="main-area">
+      <header class="top-bar">
+        <button id="menu-btn" class="floating-btn icon-btn" title="Cronologia chat">☰</button>
+        <div class="brand">
+          <img src="logo.png" alt="Logo Ghideon" class="logo" />
+          <h1>GHIDEON</h1>
+        </div>
+      </header>
+
+      <main id="chat" class="chat-box"></main>
+
+      <!-- Barra di input con tasto + a destra -->
+      <div class="bottom-wrapper">
+        <div id="plus-menu" class="plus-menu hidden">
+          <button type="button" id="upload-txt-btn" class="menu-item">📄 Leggi un file di testo (.txt)</button>
+          <button type="button" id="clear-chat-btn" class="menu-item">🗑️ Pulisci questa chat</button>
+        </div>
+        <input type="file" id="file-input" accept=".txt,.md,.js,.html,.css,.json" hidden />
+
+        <form id="form" class="input-area">
+          <input type="text" id="input" placeholder="Scrivi a Ghideon..." autocomplete="off" required />
+          <button type="button" id="plus-btn" class="floating-btn icon-btn" title="Opzioni e allegati">+</button>
+          <button type="submit" class="floating-btn send-btn">Invia</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
